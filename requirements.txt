@@ -1,0 +1,8 @@
+# 설치해야 할 패키지 목록
+fastapi
+uvicorn
+jinja2
+opencv-python
+numpy
+pillow
+python-multipart
